@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Coco Orders: read AGENTS.md rules. Live board below; continue your lane from Next.'; cat NOW.md"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -5,22 +5,37 @@
   gap: 8px;
   height: 40px;
   padding-inline: 16px;
-  border: none;
+  border: 1px solid transparent;
   border-radius: 10px;
   font-size: 15px;
   font-weight: 600;
   white-space: nowrap;
-  color: var(--color-on-brand);
-  background: var(--color-brand);
   cursor: pointer;
-  transition: background var(--speed) ease;
-}
-
-.button:hover {
-  background: var(--color-brand-hover);
+  transition:
+    color var(--speed) ease,
+    background var(--speed) ease;
 }
 
 .button:focus-visible {
   outline: 2px solid var(--color-brand);
   outline-offset: 2px;
+}
+
+.primary {
+  color: var(--color-on-brand);
+  background: var(--color-brand);
+}
+
+.primary:hover {
+  background: var(--color-brand-hover);
+}
+
+.secondary {
+  color: var(--color-brand);
+  background: var(--color-surface);
+  border-color: var(--color-brand);
+}
+
+.secondary:hover {
+  background: var(--color-hover);
 }

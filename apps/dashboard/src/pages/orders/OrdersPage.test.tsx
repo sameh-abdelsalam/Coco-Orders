@@ -15,10 +15,10 @@ describe("orders page toolbar", () => {
     expect(screen.getByRole("searchbox", { name: "بحث عام" })).toHaveValue("");
   });
 
-  it("has export and import icon buttons and an add order button", () => {
+  it("has export and import buttons with text, and an add order button", () => {
     renderApp("/orders");
-    expect(within(toolbar()).getByRole("button", { name: "تصدير الطلبات" })).toBeInTheDocument();
-    expect(within(toolbar()).getByRole("button", { name: "استيراد الطلبات" })).toBeInTheDocument();
+    expect(within(toolbar()).getByRole("button", { name: "تصدير" })).toBeInTheDocument();
+    expect(within(toolbar()).getByRole("button", { name: "استيراد" })).toBeInTheDocument();
     expect(within(toolbar()).getByRole("button", { name: "إضافة طلب" })).toBeInTheDocument();
   });
 });

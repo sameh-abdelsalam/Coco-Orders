@@ -8,7 +8,7 @@ Edit only your own lane. Rules: `AGENTS.md`.
 - Model / account: Claude (owner asked Claude to write this code), started 2026-12-01
 - Task: tasks/T-0001.md | Branch: task/T-0001-dashboard-shell | Worktree: D:/coco-orders-wt/T-0001
 - Owned paths: apps/dashboard/, docs/design/dashboard-shell.md, tasks/T-0001.md
-- Done: shell, search, bell, orders toolbar built, 14 tests pass, all checks pass, running locally
+- Done: shell, search, bell, light/dark switch, orders toolbar built, 17 tests pass, all checks pass, running locally
 - Next: owner reviews it running; then pull request and merge after his yes
 - Blocked: none
 

@@ -4,11 +4,22 @@ import styles from "./Button.module.css";
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   icon?: LucideIcon;
+  variant?: "primary" | "secondary";
 };
 
-export function Button({ icon: Icon, className, children, ...rest }: ButtonProps) {
+export function Button({
+  icon: Icon,
+  variant = "primary",
+  className,
+  children,
+  ...rest
+}: ButtonProps) {
   return (
-    <button type="button" className={[styles.button, className ?? ""].join(" ")} {...rest}>
+    <button
+      type="button"
+      className={[styles.button, styles[variant], className ?? ""].join(" ")}
+      {...rest}
+    >
       {Icon && <Icon size={18} strokeWidth={2} aria-hidden="true" />}
       {children}
     </button>

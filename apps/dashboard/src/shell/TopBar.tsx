@@ -2,6 +2,7 @@ import { Package, PanelRightClose, PanelRightOpen } from "lucide-react";
 import { IconButton } from "../ui/IconButton";
 import { NotificationsButton } from "./NotificationsButton";
 import { SearchBox } from "./SearchBox";
+import { ThemeToggle } from "./ThemeToggle";
 import styles from "./TopBar.module.css";
 
 type TopBarProps = {
@@ -27,6 +28,7 @@ export function TopBar({ pageName, sidebarOpen, onToggleSidebar }: TopBarProps) 
       />
       <h1 className={styles.pageName}>{pageName}</h1>
       <SearchBox />
+      <ThemeToggle />
       <NotificationsButton />
     </header>
   );

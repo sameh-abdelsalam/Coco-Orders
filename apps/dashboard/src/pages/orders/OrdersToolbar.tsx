@@ -1,6 +1,5 @@
 import { Download, Plus, Upload } from "lucide-react";
 import { Button } from "../../ui/Button";
-import { IconButton } from "../../ui/IconButton";
 import { SearchField } from "../../ui/SearchField";
 import styles from "./OrdersToolbar.module.css";
 
@@ -11,8 +10,12 @@ export function OrdersToolbar() {
         <SearchField label="بحث في الطلبات" />
       </form>
       <div className={styles.actions}>
-        <IconButton icon={Download} label="تصدير الطلبات" />
-        <IconButton icon={Upload} label="استيراد الطلبات" />
+        <Button variant="secondary" icon={Download}>
+          تصدير
+        </Button>
+        <Button variant="secondary" icon={Upload}>
+          استيراد
+        </Button>
         <Button icon={Plus}>إضافة طلب</Button>
       </div>
     </div>

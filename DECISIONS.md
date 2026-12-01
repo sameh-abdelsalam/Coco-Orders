@@ -29,12 +29,12 @@ One entry per decision, with date and reason. A changed decision is rewritten in
 
 ## Look and feel (approved 2026-12-01)
 
-- D-020 Identity: font IBM Plex Sans Arabic; green palette "Midnight Emerald" (#071D16, #0E3B2E,
-  #174D38, #2E7D5B, #5EBE97, #D6F7E8) with a very light page background and a success green that
-  differs from the brand. Exact values live only in `apps/dashboard/src/styles/tokens.css`.
-  Reason: the owner chose this palette (2026-12-01), replacing the first purple look.
+- D-020 Identity: font IBM Plex Sans Arabic; dark only, black (#101010, #161616) with lime #96D232,
+  off-white text #F5F5F4 and grey #B0B0AF; success colour is blue-green so it never looks like the
+  brand. Exact values live only in `apps/dashboard/src/styles/tokens.css`.
+  Reason: the owner chose this look (2026-12-01), replacing the purple and then the green palettes.
 - D-021 Dashboards are built from zero with plain CSS; no UI template or component kit. Outline
   icons only, never emoji. Reason: owner's request.
-- D-022 Dashboard layout: fixed white top bar showing the page name, a general search field and a
-  notifications bell; white sidebar on the right that
+- D-022 Dashboard layout: fixed top bar showing the page name, a general search field and a
+  notifications bell; sidebar on the right that
   opens and closes; pages never repeat their name inside. Reason: owner's request.

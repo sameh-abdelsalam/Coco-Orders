@@ -1,24 +1,27 @@
 :root {
+  color-scheme: dark;
+
   --font-main: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
 
-  --color-brand: #0e3b2e;
-  --color-brand-hover: #174d38;
-  --color-brand-accent: #2e7d5b;
-  --color-brand-soft: #5ebe97;
-  --color-brand-tint: #d6f7e8;
-  --color-page: #f4fcf8;
-  --color-surface: #ffffff;
-  --color-border: #e3ebe7;
-  --color-text: #071d16;
-  --color-text-muted: #3f5a4f;
-  --color-text-faint: #6b8379;
-  --color-shadow: rgb(7 29 22 / 12%);
-  --color-backdrop: rgb(7 29 22 / 40%);
+  --color-brand: #96d232;
+  --color-brand-hover: #a9de55;
+  --color-brand-soft: #496121;
+  --color-brand-tint: #252d19;
+  --color-on-brand: #101010;
+  --color-page: #101010;
+  --color-surface: #161616;
+  --color-field: #1c1c1c;
+  --color-border: #262626;
+  --color-text: #f5f5f4;
+  --color-text-muted: #b0b0af;
+  --color-text-faint: #7a7a78;
+  --color-shadow: rgb(0 0 0 / 50%);
+  --color-backdrop: rgb(0 0 0 / 60%);
 
-  --color-success: #15803d;
-  --color-warning: #d97706;
-  --color-danger: #dc2626;
-  --color-info: #2563eb;
+  --color-success: #2dd4bf;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+  --color-info: #60a5fa;
 
   --topbar-height: 64px;
   --sidebar-open: 248px;

@@ -21,7 +21,7 @@
   font: inherit;
   font-size: 15px;
   color: var(--color-text);
-  background: var(--color-brand-tint);
+  background: var(--color-field);
   transition:
     border-color var(--speed) ease,
     background var(--speed) ease;
@@ -33,6 +33,6 @@
 
 .input:focus {
   outline: none;
-  border-color: var(--color-brand-accent);
+  border-color: var(--color-brand);
   background: var(--color-surface);
 }

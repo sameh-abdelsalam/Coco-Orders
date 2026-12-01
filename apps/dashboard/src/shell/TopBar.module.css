@@ -33,7 +33,8 @@
 }
 
 .brandName {
-  font-weight: 700;
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
   font-size: 17px;
   color: var(--color-text);
   white-space: nowrap;
@@ -44,7 +45,8 @@
   min-width: 0;
   margin: 0;
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
   line-height: 1.4;
   color: var(--color-text);
   white-space: nowrap;

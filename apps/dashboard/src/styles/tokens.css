@@ -1,11 +1,13 @@
 :root {
   color-scheme: light;
 
-  --font-main: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+  --font-main: "Vodafone", Tahoma, Arial, sans-serif;
+  --text-strong: 0.35px;
 
-  --color-brand: #337418;
-  --color-brand-hover: #2a6113;
-  --color-on-brand: #ffffff;
+  --color-brand: #5dd62c;
+  --color-brand-hover: #4fc21f;
+  --color-brand-ink: #337418;
+  --color-on-brand: #0f0f0f;
   --color-selected: #337418;
   --color-on-selected: #f8f8f8;
   --color-page: #f8f8f8;
@@ -36,6 +38,7 @@
 
   --color-brand: #5dd62c;
   --color-brand-hover: #74e049;
+  --color-brand-ink: #5dd62c;
   --color-on-brand: #0f0f0f;
   --color-selected: #337418;
   --color-on-selected: #f8f8f8;

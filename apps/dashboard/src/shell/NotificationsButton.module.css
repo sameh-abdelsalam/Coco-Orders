@@ -17,7 +17,8 @@
 
 .title {
   margin: 0 0 8px;
-  font-weight: 600;
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
   color: var(--color-text);
 }
 

@@ -29,7 +29,7 @@ One entry per decision, with date and reason. A changed decision is rewritten in
 
 ## Look and feel (approved 2026-12-01)
 
-- D-020 Identity (final): font IBM Plex Sans Arabic; palette #0F0F0F, #202020, #5DD62C, #337418,
+- D-020 Identity (final): font Vodafone (see D-023); palette #0F0F0F, #202020, #5DD62C, #337418,
   #F8F8F8; a light look and a dark look with a switch in the top bar; clear borders; no flash on
   refresh. Exact values live only in `apps/dashboard/src/styles/tokens.css`.
   Reason: the owner fixed this palette as final (2026-12-01).
@@ -38,3 +38,7 @@ One entry per decision, with date and reason. A changed decision is rewritten in
 - D-022 Dashboard layout: fixed top bar showing the page name, a general search field and a
   light/dark switch and a notifications bell; sidebar on the right that
   opens and closes; pages never repeat their name inside. Reason: owner's request.
+- D-023 (2026-12-01) The dashboard font is Vodafone, regular weight only, taken from the old koko
+  (the one exception to "nothing copied from koko") and committed to this public repository.
+  Reason: the owner's choice. He was told the font belongs to Vodafone and has no licence file
+  here, and decided to publish it because it is already public.

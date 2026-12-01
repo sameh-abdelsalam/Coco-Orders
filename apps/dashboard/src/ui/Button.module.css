@@ -8,7 +8,8 @@
   border: 1px solid transparent;
   border-radius: 10px;
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
   white-space: nowrap;
   cursor: pointer;
   transition:
@@ -17,7 +18,7 @@
 }
 
 .button:focus-visible {
-  outline: 2px solid var(--color-brand);
+  outline: 2px solid var(--color-brand-ink);
   outline-offset: 2px;
 }
 
@@ -31,9 +32,9 @@
 }
 
 .secondary {
-  color: var(--color-brand);
+  color: var(--color-brand-ink);
   background: var(--color-surface);
-  border-color: var(--color-brand);
+  border-color: var(--color-brand-ink);
 }
 
 .secondary:hover {

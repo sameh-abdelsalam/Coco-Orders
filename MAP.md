@@ -17,6 +17,7 @@ Only what exists. Updated in the same pull request when the shape changes.
 | `apps/dashboard/src/shell/` | Top bar, sidebar, page frame |
 | `apps/dashboard/src/pages/<page>/` | One folder per page (`orders/`) |
 | `apps/dashboard/src/app/pages.tsx` | The one list of dashboard pages (sidebar and top bar read it) |
+| `apps/dashboard/src/styles/fonts/` | Font files (Vodafone), declared in `src/styles/fonts.css` |
 | `apps/dashboard/src/styles/tokens.css` | The only place colors, font and sizes are written |
 | `docs/design/` | One approved design per piece |
 | `docs/rules/manager.md` | How Claude writes tasks, drives models, reviews |

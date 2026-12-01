@@ -16,11 +16,11 @@
 }
 
 .button:hover {
-  color: var(--color-brand);
+  color: var(--color-brand-ink);
   background: var(--color-hover);
 }
 
 .button:focus-visible {
-  outline: 2px solid var(--color-brand);
+  outline: 2px solid var(--color-brand-ink);
   outline-offset: 2px;
 }

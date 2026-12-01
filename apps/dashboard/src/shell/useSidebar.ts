@@ -33,7 +33,6 @@ export type SidebarState = {
   isPhone: boolean;
   collapsed: boolean;
   drawerOpen: boolean;
-  isOpen: boolean;
   toggle: () => void;
   closeDrawer: () => void;
 };
@@ -60,7 +59,6 @@ export function useSidebar(): SidebarState {
     isPhone,
     collapsed,
     drawerOpen,
-    isOpen: isPhone ? drawerOpen : !collapsed,
     toggle,
     closeDrawer,
   };

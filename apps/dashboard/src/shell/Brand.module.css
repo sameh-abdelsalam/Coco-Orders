@@ -1,0 +1,26 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+  color: var(--color-on-brand);
+  background: var(--color-brand);
+}
+
+.name {
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
+  font-size: 1.0625rem;
+  color: var(--color-text);
+  white-space: nowrap;
+}

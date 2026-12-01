@@ -26,7 +26,7 @@ describe("dashboard shell", () => {
     expect(link).toHaveAttribute("aria-current", "page");
   });
 
-  it("closes and opens the sidebar from the top bar button", async () => {
+  it("closes and opens the sidebar from its own button", async () => {
     const user = userEvent.setup();
     renderAt("/orders");
     expect(toggle()).toHaveAttribute("aria-expanded", "true");

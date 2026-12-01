@@ -10,7 +10,7 @@ type SearchFieldProps = Omit<InputHTMLAttributes<HTMLInputElement>, "type"> & {
 export function SearchField({ label, className, ref, ...rest }: SearchFieldProps) {
   return (
     <div className={[styles.field, className ?? ""].join(" ")}>
-      <Search size={18} strokeWidth={1.75} aria-hidden="true" className={styles.icon} />
+      <Search size="1.125rem" strokeWidth={1.75} aria-hidden="true" className={styles.icon} />
       <input
         ref={ref}
         type="search"

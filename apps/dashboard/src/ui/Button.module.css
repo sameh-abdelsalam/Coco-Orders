@@ -2,12 +2,12 @@
   flex: none;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 40px;
-  padding-inline: 16px;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding-inline: 1rem;
   border: 1px solid transparent;
-  border-radius: 10px;
-  font-size: 15px;
+  border-radius: 0.625rem;
+  font-size: 0.9375rem;
   font-weight: 400;
   -webkit-text-stroke: var(--text-strong) currentColor;
   white-space: nowrap;

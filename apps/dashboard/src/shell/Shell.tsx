@@ -21,11 +21,16 @@ export function Shell() {
 
   return (
     <div className={layout}>
-      <TopBar pageName={pageName} sidebarOpen={sidebar.isOpen} onToggleSidebar={sidebar.toggle} />
+      <TopBar
+        pageName={pageName}
+        phoneMenuClosed={sidebar.isPhone && !sidebar.drawerOpen}
+        onToggleSidebar={sidebar.toggle}
+      />
       <Sidebar
         collapsed={!sidebar.isPhone && sidebar.collapsed}
         drawer={sidebar.isPhone}
         drawerOpen={sidebar.drawerOpen}
+        onToggle={sidebar.toggle}
         onNavigate={sidebar.closeDrawer}
       />
       {sidebar.isPhone && sidebar.drawerOpen && (

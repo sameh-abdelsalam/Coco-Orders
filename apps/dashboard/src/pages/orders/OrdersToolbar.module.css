@@ -2,18 +2,18 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 0.75rem;
 }
 
 .search {
-  flex: 1 1 320px;
-  max-width: 480px;
+  flex: 1 1 20rem;
+  max-width: 30rem;
 }
 
 .actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   margin-inline-start: auto;
 }
 

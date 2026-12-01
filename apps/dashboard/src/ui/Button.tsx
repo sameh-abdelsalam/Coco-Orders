@@ -20,7 +20,7 @@ export function Button({
       className={[styles.button, styles[variant], className ?? ""].join(" ")}
       {...rest}
     >
-      {Icon && <Icon size={18} strokeWidth={2} aria-hidden="true" />}
+      {Icon && <Icon size="1.125rem" strokeWidth={2} aria-hidden="true" />}
       {children}
     </button>
   );

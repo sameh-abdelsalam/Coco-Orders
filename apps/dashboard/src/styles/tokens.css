@@ -26,10 +26,10 @@
   --color-danger: #dc2626;
   --color-info: #2563eb;
 
-  --topbar-height: 64px;
-  --sidebar-open: 248px;
-  --sidebar-closed: 72px;
-  --radius: 12px;
+  --topbar-height: 4rem;
+  --sidebar-open: 15.5rem;
+  --sidebar-closed: 4.5rem;
+  --radius: 0.75rem;
   --speed: 200ms;
 }
 

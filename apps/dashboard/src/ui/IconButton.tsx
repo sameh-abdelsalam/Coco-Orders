@@ -16,7 +16,7 @@ export function IconButton({ icon: Icon, label, className, ...rest }: IconButton
       className={[styles.button, className ?? ""].join(" ")}
       {...rest}
     >
-      <Icon size={20} strokeWidth={1.75} aria-hidden="true" />
+      <Icon size="1.25rem" strokeWidth={1.75} aria-hidden="true" />
     </button>
   );
 }

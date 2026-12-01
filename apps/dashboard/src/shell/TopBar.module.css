@@ -1,50 +1,23 @@
 .topbar {
   position: fixed;
-  inset: 0 0 auto 0;
+  inset-block-start: 0;
+  inset-inline: var(--sidebar-width) 0;
   z-index: 30;
   height: var(--topbar-height);
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding-inline: 16px;
+  gap: 0.75rem;
+  padding-inline: 1rem;
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: calc(var(--sidebar-width) - 28px);
-  min-width: 40px;
-  overflow: hidden;
-  transition: width var(--speed) ease;
-}
-
-.logo {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  color: var(--color-on-brand);
-  background: var(--color-brand);
-}
-
-.brandName {
-  font-weight: 400;
-  -webkit-text-stroke: var(--text-strong) currentColor;
-  font-size: 17px;
-  color: var(--color-text);
-  white-space: nowrap;
+  transition: inset-inline-start var(--speed) ease;
 }
 
 .pageName {
   flex: 0 1 auto;
   min-width: 0;
   margin: 0;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 400;
   -webkit-text-stroke: var(--text-strong) currentColor;
   line-height: 1.4;
@@ -55,15 +28,11 @@
 }
 
 @media (max-width: 767px) {
-  .brand {
-    width: auto;
-  }
-
-  .brandName {
-    display: none;
+  .topbar {
+    inset-inline-start: 0;
   }
 
   .pageName {
-    font-size: 18px;
+    font-size: 1.125rem;
   }
 }

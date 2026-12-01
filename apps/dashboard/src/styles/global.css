@@ -1,3 +1,7 @@
+html {
+  font-size: 87.5%;
+}
+
 *,
 *::before,
 *::after {
@@ -8,7 +12,6 @@ html,
 body {
   margin: 0;
   font-family: var(--font-main);
-  font-size: 16px;
   line-height: 1.6;
   color: var(--color-text);
   background: var(--color-page);

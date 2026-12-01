@@ -1,10 +1,10 @@
 .sidebar {
   position: fixed;
-  inset-block: var(--topbar-height) 0;
+  inset-block: 0;
   inset-inline-start: 0;
   z-index: 20;
   width: var(--sidebar-open);
-  padding: 16px 12px;
+  padding: 0 0.75rem 1rem;
   overflow: hidden auto;
   background: var(--color-surface);
   border-inline-end: 1px solid var(--color-border);
@@ -17,10 +17,26 @@
   width: var(--sidebar-closed);
 }
 
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  height: var(--topbar-height);
+  margin-block-end: 1rem;
+  padding-inline: 0.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.collapsed .head {
+  justify-content: center;
+  padding-inline: 0;
+}
+
 .list {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 0.25rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -29,11 +45,11 @@
 .link {
   display: flex;
   align-items: center;
-  gap: 12px;
-  height: 44px;
-  padding-inline: 12px;
-  border-radius: 10px;
-  font-size: 15px;
+  gap: 0.75rem;
+  height: 2.75rem;
+  padding-inline: 0.75rem;
+  border-radius: 0.625rem;
+  font-size: 0.9375rem;
   font-weight: 400;
   color: var(--color-text-muted);
   text-decoration: none;

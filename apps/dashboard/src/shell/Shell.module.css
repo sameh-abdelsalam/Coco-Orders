@@ -8,7 +8,7 @@
 }
 
 .main {
-  padding: calc(var(--topbar-height) + 24px) 24px 24px;
+  padding: calc(var(--topbar-height) + 1.5rem) 1.5rem 1.5rem;
   margin-inline-start: var(--sidebar-width);
   min-height: 100vh;
   transition: margin var(--speed) ease;
@@ -16,7 +16,7 @@
 
 .backdrop {
   position: fixed;
-  inset: var(--topbar-height) 0 0 0;
+  inset: 0;
   z-index: 35;
   background: var(--color-backdrop);
 }
@@ -24,6 +24,6 @@
 @media (max-width: 767px) {
   .main {
     margin-inline-start: 0;
-    padding: calc(var(--topbar-height) + 16px) 16px 16px;
+    padding: calc(var(--topbar-height) + 1rem) 1rem 1rem;
   }
 }

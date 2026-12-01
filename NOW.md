@@ -18,7 +18,7 @@ Edit only your own lane. Rules: `AGENTS.md`.
 
 ## Waiting for the owner
 
-- The first piece to build, in detail.
+- Design the orders page filters together.
 
 ## Open pull requests
 

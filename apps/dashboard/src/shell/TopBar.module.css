@@ -1,0 +1,38 @@
+.topbar {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: var(--sidebar-width) 0;
+  z-index: 30;
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-inline: 1rem;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  transition: inset-inline-start var(--speed) ease;
+}
+
+.pageName {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
+  line-height: 1.4;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 767px) {
+  .topbar {
+    inset-inline-start: 0;
+  }
+
+  .pageName {
+    font-size: 1.125rem;
+  }
+}

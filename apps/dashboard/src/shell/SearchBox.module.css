@@ -1,0 +1,40 @@
+.box {
+  display: flex;
+  align-items: center;
+  flex: 0 1 26.25rem;
+  margin-inline-start: auto;
+}
+
+.field {
+  flex: 1;
+}
+
+.phoneOpener,
+.phoneCloser {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .phoneOpener {
+    display: grid;
+    margin-inline-start: auto;
+  }
+
+  .box {
+    display: none;
+  }
+
+  .box.phoneOpen {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    gap: 0.5rem;
+    padding-inline: 1rem;
+    background: var(--color-surface);
+  }
+
+  .phoneOpen .phoneCloser {
+    display: grid;
+  }
+}

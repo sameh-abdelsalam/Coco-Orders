@@ -1,0 +1,42 @@
+.button {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding-inline: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.625rem;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  -webkit-text-stroke: var(--text-strong) currentColor;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color var(--speed) ease,
+    background var(--speed) ease;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-brand-ink);
+  outline-offset: 2px;
+}
+
+.primary {
+  color: var(--color-on-brand);
+  background: var(--color-brand);
+}
+
+.primary:hover {
+  background: var(--color-brand-hover);
+}
+
+.secondary {
+  color: var(--color-brand-ink);
+  background: var(--color-surface);
+  border-color: var(--color-brand-ink);
+}
+
+.secondary:hover {
+  background: var(--color-hover);
+}

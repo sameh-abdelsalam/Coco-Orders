@@ -29,10 +29,10 @@ One entry per decision, with date and reason. A changed decision is rewritten in
 
 ## Look and feel (approved 2026-12-01)
 
-- D-020 Identity (final): font Vodafone (see D-023); palette #0F0F0F, #202020, #5DD62C, #337418,
-  #F8F8F8; a light look and a dark look with a switch in the top bar; clear borders; no flash on
+- D-020 Identity (final): font Vodafone (see D-023); light palette #069A51, #FFFFFF, #F3F3F3,
+  #0A0A0A; dark palette #0F0F0F, #202020, #5DD62C, #337418, #F8F8F8; a light look and a dark look with a switch in the top bar; clear borders; no flash on
   refresh. Exact values live only in `apps/dashboard/src/styles/tokens.css`.
-  Reason: the owner fixed this palette as final (2026-12-01).
+  Reason: the owner fixed these two palettes as final (2026-12-01).
 - D-021 Dashboards are built from zero with plain CSS; no UI template or component kit. Outline
   icons only, never emoji. Reason: owner's request.
 - D-022 Dashboard layout: fixed top bar showing the page name, a general search field and a

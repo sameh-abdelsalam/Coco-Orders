@@ -5,13 +5,13 @@
 - Font: Vodafone, regular weight only (Arabic and Latin files in `src/styles/fonts/`, declared in
   `src/styles/fonts.css`). The browser never fakes bold (`font-synthesis: none`); strong text
   (page name, brand, buttons, current page) gets a light stroke, `--text-strong` in tokens.css.
-- Palette (final, owner 2026-12-01): `#0F0F0F`, `#202020`, `#5DD62C`, `#337418`, `#F8F8F8`.
-  Values live only in `src/styles/tokens.css`: light in `:root`, dark in `:root[data-theme="dark"]`.
-  - Both looks: brand `#5DD62C` with `#0F0F0F` text (logo, main button).
-  - Light: page `#F8F8F8`, surfaces white, text `#0F0F0F`; green used as text or a thin line is
-    `#337418` (readable on white).
-  - Dark: page `#0F0F0F`, surfaces `#202020`, text `#F8F8F8`; green text and lines `#5DD62C`.
-  - Both: current page in the sidebar on `#337418` with `#F8F8F8` text and icon.
+- Two palettes (owner 2026-12-01). Values live only in `src/styles/tokens.css`: light in `:root`,
+  dark in `:root[data-theme="dark"]`.
+  - Light: green `#069A51`, white `#FFFFFF`, light grey `#F3F3F3`, black `#0A0A0A`. Page grey,
+    surfaces white, text black; green with white text for the logo, main button and current page;
+    green also for green text and lines.
+  - Dark: `#0F0F0F`, `#202020`, `#5DD62C`, `#337418`, `#F8F8F8`. Page `#0F0F0F`, surfaces
+    `#202020`, text `#F8F8F8`; brand `#5DD62C` with `#0F0F0F` text; current page on `#337418`.
   - Borders clear on purpose: between areas, and stronger around fields and icon buttons.
   - Status colours are not the brand green (success is blue-green), each tuned per look.
 - Light and dark switch: a sun/moon button in the top bar, before the bell. The choice is saved

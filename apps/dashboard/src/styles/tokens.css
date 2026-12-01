@@ -4,22 +4,22 @@
   --font-main: "Vodafone", Tahoma, Arial, sans-serif;
   --text-strong: 0.35px;
 
-  --color-brand: #5dd62c;
-  --color-brand-hover: #4fc21f;
-  --color-brand-ink: #337418;
-  --color-on-brand: #0f0f0f;
-  --color-selected: #337418;
-  --color-on-selected: #f8f8f8;
-  --color-page: #f8f8f8;
+  --color-brand: #069a51;
+  --color-brand-hover: #058645;
+  --color-brand-ink: #069a51;
+  --color-on-brand: #ffffff;
+  --color-selected: #069a51;
+  --color-on-selected: #ffffff;
+  --color-page: #f3f3f3;
   --color-surface: #ffffff;
-  --color-hover: #efefef;
+  --color-hover: #ededed;
   --color-border: #d6d6d6;
   --color-border-strong: #b0b0b0;
-  --color-text: #0f0f0f;
+  --color-text: #0a0a0a;
   --color-text-muted: #4a4a4a;
   --color-text-faint: #7a7a7a;
-  --color-shadow: rgb(15 15 15 / 12%);
-  --color-backdrop: rgb(15 15 15 / 40%);
+  --color-shadow: rgb(10 10 10 / 12%);
+  --color-backdrop: rgb(10 10 10 / 40%);
 
   --color-success: #0d9488;
   --color-warning: #b45309;

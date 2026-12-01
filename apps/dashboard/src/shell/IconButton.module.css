@@ -10,10 +10,13 @@
   color: var(--color-brand);
   background: var(--color-surface);
   cursor: pointer;
-  transition: background var(--speed) ease;
+  transition:
+    color var(--speed) ease,
+    background var(--speed) ease;
 }
 
 .button:hover {
+  color: var(--color-brand-hover);
   background: var(--color-brand-tint);
 }
 

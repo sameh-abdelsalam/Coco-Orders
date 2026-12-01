@@ -1,17 +1,21 @@
 :root {
   --font-main: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
 
-  --color-brand: #2d1b69;
-  --color-brand-accent: #7c3aed;
-  --color-brand-tint: #f4f0ff;
+  --color-brand: #0e3b2e;
+  --color-brand-hover: #174d38;
+  --color-brand-accent: #2e7d5b;
+  --color-brand-soft: #5ebe97;
+  --color-brand-tint: #d6f7e8;
+  --color-page: #f4fcf8;
   --color-surface: #ffffff;
-  --color-border: #e5e5e5;
-  --color-text: #0f172b;
-  --color-text-muted: #45556c;
-  --color-text-faint: #62748e;
-  --color-backdrop: rgb(15 23 43 / 40%);
+  --color-border: #e3ebe7;
+  --color-text: #071d16;
+  --color-text-muted: #3f5a4f;
+  --color-text-faint: #6b8379;
+  --color-shadow: rgb(7 29 22 / 12%);
+  --color-backdrop: rgb(7 29 22 / 40%);
 
-  --color-success: #059669;
+  --color-success: #15803d;
   --color-warning: #d97706;
   --color-danger: #dc2626;
   --color-info: #2563eb;

@@ -4,10 +4,15 @@
 
 - Font: IBM Plex Sans Arabic (Arabic and Latin), weights 400, 500, 600, 700, bundled with the app
   (`@fontsource`, open font licence). No web font requests at run time.
-- Colors (CSS variables in `src/styles/tokens.css`, the only place a color is written):
-  brand `#2D1B69`, brand accent `#7C3AED`, brand tint `#F4F0FF`, surface `#FFFFFF`, border `#E5E5E5`,
-  text `#0F172B`, text muted `#45556C`, text faint `#62748E`;
-  success `#059669`, warning `#D97706`, danger `#DC2626`, info `#2563EB`.
+- Colors (CSS variables in `src/styles/tokens.css`, the only place a color is written), green
+  palette "Midnight Emerald" chosen by the owner:
+  - `#071D16` text; `#0E3B2E` brand (logo, page name, current page); `#174D38` hover;
+    `#2E7D5B` accent (current page icon, focus, search while typing); `#5EBE97` soft line around
+    the current page; `#D6F7E8` tint (current page and search backgrounds).
+  - Page background `#F4FCF8` (much lighter than the tint, easy on the eyes); top bar and sidebar
+    white; borders `#E3EBE7`; muted text `#3F5A4F`, faint text `#6B8379`.
+  - Status: success `#15803D` (a different green from the brand), warning `#D97706`,
+    danger `#DC2626`, info `#2563EB`.
 - Icons: `lucide-react` outline icons only. No emoji.
 - Built from zero with plain CSS modules; no UI template or component kit.
 

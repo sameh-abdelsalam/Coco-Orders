@@ -26,3 +26,13 @@ One entry per decision, with date and reason. A changed decision is rewritten in
 - D-016 Docker + Caddy on the owner's server (6 cores, 11 GB RAM, 96 GB disk).
 - D-017 Off-server backups and monitoring are built last, but no real merchant enters before both
   work and a restore is tested.
+
+## Look and feel (approved 2026-12-01)
+
+- D-020 Identity: font IBM Plex Sans Arabic; colors deep purple #2D1B69, purple #7C3AED, light
+  lavender #F4F0FF, white. Exact values live only in `apps/dashboard/src/styles/tokens.css`.
+  Reason: the owner chose the look of a site he likes as the platform's identity.
+- D-021 Dashboards are built from zero with plain CSS; no UI template or component kit. Outline
+  icons only, never emoji. Reason: owner's request.
+- D-022 Dashboard layout: fixed white top bar showing the page name; white sidebar on the right that
+  opens and closes; pages never repeat their name inside. Reason: owner's request.

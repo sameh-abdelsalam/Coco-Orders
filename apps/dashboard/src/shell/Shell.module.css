@@ -1,0 +1,28 @@
+.shell {
+  --sidebar-width: var(--sidebar-open);
+  min-height: 100vh;
+}
+
+.shell.collapsed {
+  --sidebar-width: var(--sidebar-closed);
+}
+
+.main {
+  padding-top: var(--topbar-height);
+  margin-inline-start: var(--sidebar-width);
+  min-height: 100vh;
+  transition: margin var(--speed) ease;
+}
+
+.backdrop {
+  position: fixed;
+  inset: var(--topbar-height) 0 0 0;
+  z-index: 35;
+  background: var(--color-backdrop);
+}
+
+@media (max-width: 767px) {
+  .main {
+    margin-inline-start: 0;
+  }
+}

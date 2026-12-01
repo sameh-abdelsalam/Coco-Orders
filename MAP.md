@@ -12,6 +12,10 @@ Only what exists. Updated in the same pull request when the shape changes.
 | `ROADMAP.md` | Approved pieces in order |
 | `tasks/` | One file per open task (`_TEMPLATE.md` to copy) |
 | `docs/rules/` | Workflow, code quality, testing, documentation details |
+| `apps/dashboard/` | Merchant dashboard (React + TypeScript + Vite): shell, pages |
+| `apps/dashboard/src/app/pages.tsx` | The one list of dashboard pages (sidebar and top bar read it) |
+| `apps/dashboard/src/styles/tokens.css` | The only place colors, font and sizes are written |
+| `docs/design/` | One approved design per piece |
 | `docs/rules/manager.md` | How Claude writes tasks, drives models, reviews |
 | `docs/OWNER_GUIDE_AR.md` | Plain Arabic summary for the owner |
 | `.githooks/pre-push` | Blocks direct pushes to `main` |

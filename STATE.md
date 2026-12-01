@@ -4,7 +4,9 @@ Only what exists now. Updated in the same pull request as every change; history 
 
 ## Exists
 
-- Work system only (rules, board, task template). No design pieces, no code, nothing deployed.
+- Work system (rules, board, task template).
+- Merchant dashboard shell (`apps/dashboard`): top bar, collapsible sidebar, empty orders page.
+  Runs locally only (`npm run dev`); nothing deployed. Checks: `npm run check`.
 
 ## Known issues
 

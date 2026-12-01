@@ -4,5 +4,4 @@ A piece is added only when the owner approves it. Status: designing | building |
 
 | # | Piece | Status |
 |---|---|---|
-
-(none yet)
+| 1 | Dashboard shell: fixed top bar, white collapsible sidebar, empty orders page | building |

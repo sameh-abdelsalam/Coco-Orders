@@ -4,7 +4,13 @@ Edit only your own lane. Rules: `AGENTS.md`.
 
 ## Active lanes
 
-(none)
+### T-0001: Dashboard shell
+- Model / account: Claude (owner asked Claude to write this code), started 2026-12-01
+- Task: tasks/T-0001.md | Branch: task/T-0001-dashboard-shell | Worktree: D:/coco-orders-wt/T-0001
+- Owned paths: apps/dashboard/, docs/design/dashboard-shell.md, tasks/T-0001.md
+- Done: shell built, 8 tests pass, all checks pass, running locally
+- Next: owner reviews it running; then pull request and merge after his yes
+- Blocked: none
 
 <!-- Lane block:
 ### <id>: <title>
@@ -18,7 +24,7 @@ Edit only your own lane. Rules: `AGENTS.md`.
 
 ## Waiting for the owner
 
-- The first piece to build, in detail.
+- Approve the running dashboard shell (T-0001).
 
 ## Open pull requests
 

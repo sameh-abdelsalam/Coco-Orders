@@ -35,7 +35,7 @@
 .brandName {
   font-weight: 700;
   font-size: 17px;
-  color: var(--color-brand);
+  color: var(--color-text);
   white-space: nowrap;
 }
 

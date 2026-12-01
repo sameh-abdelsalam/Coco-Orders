@@ -18,7 +18,7 @@
 .title {
   margin: 0 0 8px;
   font-weight: 600;
-  color: var(--color-brand);
+  color: var(--color-text);
 }
 
 .empty {

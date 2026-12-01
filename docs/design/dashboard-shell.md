@@ -4,26 +4,29 @@
 
 - Font: IBM Plex Sans Arabic (Arabic and Latin), weights 400, 500, 600, 700, bundled with the app
   (`@fontsource`, open font licence). No web font requests at run time.
-- Colors (CSS variables in `src/styles/tokens.css`, the only place a color is written): dark only,
-  black and lime, chosen by the owner. No light mode and no switch until that piece is approved.
-  - Page `#101010`; top bar, sidebar, panels `#161616`; fields `#1C1C1C`; borders `#262626`.
-  - Brand lime `#96D232` (logo, main button with `#101010` text, current page, focus, search while
-    typing); hover `#A9DE55`; current page background `#252D19` with a `#496121` line.
-  - Text `#F5F5F4`; muted text and normal icons `#B0B0AF`; faint text `#7A7A78`.
-  - Status (lighter, to read on black): success `#2DD4BF` (blue-green, never confused with the
-    brand), warning `#FBBF24`, danger `#F87171`, info `#60A5FA`.
+- Colors (CSS variables in `src/styles/tokens.css`, the only place a color is written): light,
+  with a dark lime brand, chosen by the owner. No dark mode, no neon, no pale lime anywhere.
+  - Page `#F5F5F4`; top bar, sidebar, panels and fields white `#FFFFFF`.
+  - Borders made clear on purpose: between areas `#D6D6D3`; around fields and icon buttons
+    `#B0B0AF`.
+  - Brand dark lime `#3F6510` (logo, main button, focus, search while typing) with white text;
+    hover `#4D7A13`; its lighter shade is still dark, `#5E8C17`, behind the current page in the
+    sidebar with white text and icon.
+  - Text `#101010`; muted `#4A4A48`; faint `#7A7A78`; grey hover `#F0F0EE`.
+  - Status: success `#0D9488` (blue-green, never confused with the brand), warning `#B45309`,
+    danger `#DC2626`, info `#2563EB`.
 - Icons: `lucide-react` outline icons only. No emoji.
 - Built from zero with plain CSS modules; no UI template or component kit.
 
 ## Layout (right to left)
 
-- Top bar: fixed, dark surface, full width, 64px. In order: brand, sidebar button, current page name,
+- Top bar: fixed, white, full width, 64px. In order: brand, sidebar button, current page name,
   general search field, notifications bell.
 - Search: one field "بحث عام"; it does not search anything until a piece that feeds it is approved.
   Phone: a search button opens the field over the top bar; Escape or a tap outside closes it.
 - Notifications bell: opens a small panel; empty ("لا توجد إشعارات جديدة.") until a piece that sends
   notifications is approved. Closes with the bell, Escape, or a click outside.
-- Sidebar: dark surface, on the right, under the top bar. Open 248px with icon and label; closed 72px,
+- Sidebar: white, on the right, under the top bar. Open 248px with icon and label; closed 72px,
   icons only, label shown as a tooltip. Open/closed is saved in `localStorage` (`coco.sidebar`).
 - Phone (under 768px): sidebar hidden; the button slides it over the page with a dim backdrop;
   choosing a page or tapping the backdrop closes it.

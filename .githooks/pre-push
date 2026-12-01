@@ -1,0 +1,11 @@
+#!/bin/sh
+# Blocks pushing to main. Changes reach main only through reviewed pull requests.
+while read local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    if [ "$ALLOW_MAIN_PUSH" != "1" ]; then
+      echo "Blocked: never push to main. Push your task branch and open a pull request." >&2
+      exit 1
+    fi
+  fi
+done
+exit 0

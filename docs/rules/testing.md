@@ -2,29 +2,20 @@
 
 ## What must be tested
 
-- Every rule about money, the ledger, stock, order status, permissions or tenant isolation: a test that
-  fails if the rule breaks.
-- Every adapter (shipping, payment, WhatsApp, ads): tests against recorded responses, including errors
-  and timeouts.
-- Every API endpoint: one success test and the main refusal tests (no key, wrong tenant, bad input,
-  duplicate request).
+- Every rule about money, stock, order status, permissions or store isolation: a test that fails if
+  the rule breaks.
+- Every outside-service adapter: tests against recorded responses, including errors and timeouts.
+- Every API endpoint: one success test and the main refusals (no key, other store, bad input, duplicate).
 - Bugs: the failing test comes first, then the fix.
 
-## How tests run
+## How
 
-- Go: table tests; database tests run against a real PostgreSQL in Docker, never mocks of the database.
-- Tenant isolation: a shared test helper creates two stores and proves store A cannot see store B.
-- Dashboards: Vitest for logic, Playwright for the main flows once screens exist.
-- Load tests (k6) before launch and after big changes.
-
-## How results are reported
-
-- Every check runs through the quiet runner (`tools/test-quiet.sh`, created in task 1.1): it prints only
-  failures and one `DONE exit=<code>` line.
+- Database tests run against a real PostgreSQL in Docker, never a mocked database.
+- Store isolation: a shared helper creates two stores and proves neither can see the other.
 - While working: the changed module's tests. Before a pull request: the full suite once.
-- The PR description carries the final result lines. Never paste long logs.
+- Every check prints only failures and one final result line (quiet runner, built with the first code task).
 
 ## Definition of done
 
-Format, lint, typecheck and tests all pass; acceptance criteria all checked; STATE.md and MAP.md
-updated; the Progress log has the last line.
+Format, lint, typecheck and tests pass; acceptance criteria all checked; STATE.md and MAP.md updated;
+result lines in the PR; last Progress log line written.

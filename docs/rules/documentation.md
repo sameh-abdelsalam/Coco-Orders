@@ -1,21 +1,18 @@
 # Documentation
 
-## Which file holds what
+| File | Holds | Updated |
+|---|---|---|
+| `NOW.md` | Active lanes, waiting items, open pull requests | By each lane after every step |
+| `tasks/<id>.md` | One task: goal, owned paths, what to read, criteria, progress log | Manager writes; executor appends log |
+| `STATE.md` | What exists and works, known issues, done list | In the same PR as the change |
+| `DECISIONS.md` | What the owner agreed, with date and reason | When agreed |
+| `MAP.md` | Every existing folder and what it owns | In the same PR when the shape changes |
+| `ROADMAP.md` | Pieces the owner approved, in order | When a piece is approved, starts or ends |
+| `docs/design/<piece>.md` | Design of one piece, written when the owner reaches and approves it | Before its code |
 
-| File | Holds | Who updates | When |
-|---|---|---|---|
-| `NOW.md` | Active lanes, waiting items, branches waiting for review | Each lane's model; manager for the rest | After every step |
-| `tasks/<id>.md` | One task's goal, limits, progress log | Manager writes, executor appends log | After every step |
-| `STATE.md` | What exists, works, is missing; known issues; done list | The PR that changes it | Same PR |
-| `DECISIONS.md` | Agreed decisions | Manager, after the owner's yes | When agreed |
-| `MAP.md` | Folders, modules, shared code | The PR that changes the shape | Same PR |
-| `ROADMAP.md` | Build order and piece status | Manager | When a piece starts or ends |
-| `docs/architecture/` | Design | Manager, after the owner's yes | Before code that changes it |
-
-## Rules
-
-- Current truth only. Replace, do not append: an outdated sentence is deleted, not marked "old".
-- Never describe something unbuilt as built. Planned things are marked "(planned)".
-- No duplicated information: say it in one file, point to it from the others.
-- English for model-facing documents; `docs/OWNER_GUIDE_AR.md` is the owner's plain Arabic summary.
-- No emoji, no long logs, no chat transcripts in documents.
+Rules:
+- Current truth only: replace, never append "old" notes. Delete what is outdated.
+- Nothing ahead of time: no file or section for a piece the owner has not reached.
+- Say each thing in one file; point to it from others.
+- Keep files short: every session pays for what it reads.
+- No emoji, no long logs, no chat transcripts.

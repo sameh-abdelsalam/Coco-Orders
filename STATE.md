@@ -1,28 +1,15 @@
 # STATE: the project's memory
 
-What exists now, what works, what does not. Updated in the same pull request as every change.
-Only current truth lives here; history is in git.
+Only what exists now. Updated in the same pull request as every change; history is in git.
 
-## What exists
+## Exists
 
-- 2026-12-01: architecture documents and the work system only. No code, no database, nothing deployed.
-
-## Built and working
-
-(nothing yet)
-
-## Not built yet
-
-Everything in `docs/architecture/10_features.md`. Build order: `ROADMAP.md`.
+- Work system only (rules, board, task template). No design pieces, no code, nothing deployed.
 
 ## Known issues
 
 (none)
 
-## Ideas (not agreed, not planned)
+## Done (last 15; date, task, title, by, PR)
 
-(none)
-
-## Done (last 15 tasks; one line each: date, task id, title, by, PR)
-
-(none)
+- 2026-12-01, setup, work system and repository, Claude

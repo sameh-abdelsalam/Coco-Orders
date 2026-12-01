@@ -1,27 +1,25 @@
-# NOW: who works on what, right now
+# NOW: who works on what
 
-The live board. Read it first. Edit only your own lane. Rules: `AGENTS.md` section 2.
+Edit only your own lane. Rules: `AGENTS.md`.
 
 ## Active lanes
 
-(none: no code task has started)
+(none)
 
-<!-- Copy for a new lane:
-### <task id>: <title>
-- Model / session: <name>, started <date>
-- Task file: tasks/<id>.md
-- Branch / worktree: task/<id>-<slug>, D:/coco-orders-wt/<id>
-- Owned paths: <exact folders or files; nobody else may touch them>
-- Done: <short list>
-- Next: <the exact next step, so another model can continue without asking>
-- Blocked: <what, and who must act> (or none)
+<!-- Lane block:
+### <id>: <title>
+- Model / account: <name>, started <date>
+- Task: tasks/<id>.md | Branch: task/<id>-<slug> | Worktree: D:/coco-orders-wt/<id>
+- Owned paths: <exact paths>
+- Done: <short>
+- Next: <exact next step>
+- Blocked: none
 -->
 
 ## Waiting for the owner
 
-- Approve the build order in `ROADMAP.md` before the first task file is written.
-- Visual system of the dashboard (font, colors, corners): agree before the first screen (`DECISIONS.md` D-020).
+- The first piece to build, in detail.
 
-## Waiting for review (finished task branches)
+## Open pull requests
 
 (none)

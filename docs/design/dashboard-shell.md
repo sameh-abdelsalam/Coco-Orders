@@ -24,16 +24,22 @@
 
 ## Layout (right to left)
 
-- Top bar: fixed, white, full width, 64px. In order: brand, sidebar button, current page name,
-  general search field, light/dark switch, notifications bell.
+- Sizes: every size is in `rem` and follows one base, `html { font-size: 87.5% }` in `global.css`
+  (14px on a normal browser). The whole dashboard grows or shrinks together and keeps the same
+  proportions on any computer. Only 1-2px lines stay in px.
+- Top bar: fixed, white, from the sidebar's edge to the screen's edge, 4rem. In order: current
+  page name, general search field, light/dark switch, notifications bell.
 - Search: one field "بحث عام"; it does not search anything until a piece that feeds it is approved.
   Phone: a search button opens the field over the top bar; Escape or a tap outside closes it.
 - Notifications bell: opens a small panel; empty ("لا توجد إشعارات جديدة.") until a piece that sends
   notifications is approved. Closes with the bell, Escape, or a click outside.
-- Sidebar: white, on the right, under the top bar. Open 248px with icon and label; closed 72px,
-  icons only, label shown as a tooltip. Open/closed is saved in `localStorage` (`coco.sidebar`).
-- Phone (under 768px): sidebar hidden; the button slides it over the page with a dim backdrop;
-  choosing a page or tapping the backdrop closes it.
+- Sidebar: white, on the right, full height, its border line running to the top. Its head (same
+  height as the top bar, line under it) holds the brand and the close button. Open 15.5rem with
+  icon and label; closed 4.5rem, icons only, label shown as a tooltip, and the head shows only the
+  open button. Open/closed is saved in `localStorage` (`coco.sidebar`).
+- Phone (under 768px): sidebar hidden; the top bar shows the logo and the open button, which slides
+  the sidebar over the page with a dim backdrop; its own button, choosing a page or tapping the
+  backdrop closes it.
 - Page area: page background. Pages never repeat their own name; the top bar shows it.
 
 ## Pages

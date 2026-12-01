@@ -35,10 +35,14 @@ One entry per decision, with date and reason. A changed decision is rewritten in
   Reason: the owner fixed these two palettes as final (2026-12-01).
 - D-021 Dashboards are built from zero with plain CSS; no UI template or component kit. Outline
   icons only, never emoji. Reason: owner's request.
-- D-022 Dashboard layout: fixed top bar showing the page name, a general search field and a
+- D-022 Dashboard layout: full-height sidebar holding the brand and its own open/close button;
+  fixed top bar showing the page name, a general search field and a
   light/dark switch and a notifications bell; sidebar on the right that
   opens and closes; pages never repeat their name inside. Reason: owner's request.
 - D-023 (2026-12-01) The dashboard font is Vodafone, regular weight only, taken from the old koko
   (the one exception to "nothing copied from koko") and committed to this public repository.
   Reason: the owner's choice. He was told the font belongs to Vodafone and has no licence file
   here, and decided to publish it because it is already public.
+- D-024 (2026-12-01) Every dashboard size is in rem from one base (87.5%, 14px on a normal
+  browser), so the whole dashboard keeps the same proportions on any computer. Reason: the owner
+  asked for a smaller dashboard that looks the same everywhere, done the professional way.

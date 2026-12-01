@@ -16,4 +16,5 @@ Only what exists now. Updated in the same pull request as every change; history 
 
 ## Done (last 15; date, task, title, by, PR)
 
+- 2026-12-01, T-0001, dashboard shell (sidebar, top bar, light/dark, orders toolbar, rem sizes), Claude, PR pending
 - 2026-12-01, setup, work system and repository, Claude

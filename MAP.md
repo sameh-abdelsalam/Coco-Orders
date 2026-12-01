@@ -12,6 +12,7 @@ Only what exists. Updated in the same pull request when the shape changes.
 | `ROADMAP.md` | Approved pieces in order |
 | `tasks/` | One file per open task (`_TEMPLATE.md` to copy) |
 | `docs/rules/` | Workflow, code quality, testing, documentation details |
+| `docs/rules/manager.md` | How Claude writes tasks, drives models, reviews |
 | `docs/OWNER_GUIDE_AR.md` | Plain Arabic summary for the owner |
 | `.githooks/pre-push` | Blocks direct pushes to `main` |
 | `.access/` | Server access, local only, never in git |

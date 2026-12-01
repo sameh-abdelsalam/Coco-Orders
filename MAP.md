@@ -13,6 +13,9 @@ Only what exists. Updated in the same pull request when the shape changes.
 | `tasks/` | One file per open task (`_TEMPLATE.md` to copy) |
 | `docs/rules/` | Workflow, code quality, testing, documentation details |
 | `apps/dashboard/` | Merchant dashboard (React + TypeScript + Vite): shell, pages |
+| `apps/dashboard/src/ui/` | Shared building blocks: Button, IconButton, SearchField |
+| `apps/dashboard/src/shell/` | Top bar, sidebar, page frame |
+| `apps/dashboard/src/pages/<page>/` | One folder per page (`orders/`) |
 | `apps/dashboard/src/app/pages.tsx` | The one list of dashboard pages (sidebar and top bar read it) |
 | `apps/dashboard/src/styles/tokens.css` | The only place colors, font and sizes are written |
 | `docs/design/` | One approved design per piece |

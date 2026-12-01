@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Search, X } from "lucide-react";
-import { IconButton } from "./IconButton";
+import { IconButton } from "../ui/IconButton";
+import { SearchField } from "../ui/SearchField";
 import { useDismiss } from "./useDismiss";
 import styles from "./SearchBox.module.css";
 
@@ -29,14 +30,7 @@ export function SearchBox() {
         className={[styles.box, phoneOpen ? styles.phoneOpen : ""].join(" ")}
         onSubmit={(event) => event.preventDefault()}
       >
-        <Search size={18} strokeWidth={1.75} aria-hidden="true" className={styles.icon} />
-        <input
-          ref={inputRef}
-          type="search"
-          className={styles.input}
-          aria-label="بحث عام"
-          placeholder="بحث"
-        />
+        <SearchField ref={inputRef} label="بحث عام" className={styles.field} />
         <IconButton icon={X} label="إغلاق البحث" className={styles.phoneCloser} onClick={close} />
       </form>
     </>

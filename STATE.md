@@ -6,7 +6,8 @@ Only what exists now. Updated in the same pull request as every change; history 
 
 - Work system (rules, board, task template).
 - Merchant dashboard shell (`apps/dashboard`): top bar with general search and
-  notifications bell (both empty for now), collapsible sidebar, empty orders page.
+  notifications bell (both empty for now), collapsible sidebar, orders page with a
+  toolbar (search, export, import, add order; none act yet).
   Runs locally only (`npm run dev`); nothing deployed. Checks: `npm run check`.
 
 ## Known issues

@@ -36,5 +36,14 @@
 |---|---|---|
 | `/orders` | إدارة الطلبات | `ClipboardList` |
 
+Orders page (`src/pages/orders/`): one toolbar row. Right: the page's own search field
+"بحث في الطلبات" (separate from the general search). Left: export and import icon buttons, then the
+main button "إضافة طلب". On a phone the search takes a full row and the buttons go under it. None of
+these act yet: each one is designed with the owner when its piece is reached. Filters go under the
+toolbar after the owner and Claude design them together.
+
+Shared building blocks live once in `src/ui/`: `Button` (main button), `IconButton` (icon only,
+with tooltip), `SearchField` (search input with icon).
+
 `/` redirects to `/orders`. Pages are listed once in `src/app/pages.tsx`; the sidebar and the top
 bar both read that list.

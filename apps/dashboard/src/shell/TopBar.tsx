@@ -1,5 +1,5 @@
 import { Package, PanelRightClose, PanelRightOpen } from "lucide-react";
-import { IconButton } from "./IconButton";
+import { IconButton } from "../ui/IconButton";
 import { NotificationsButton } from "./NotificationsButton";
 import { SearchBox } from "./SearchBox";
 import styles from "./TopBar.module.css";

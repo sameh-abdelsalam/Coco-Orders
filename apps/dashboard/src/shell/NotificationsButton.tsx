@@ -1,6 +1,6 @@
 import { useCallback, useRef, useState } from "react";
 import { Bell } from "lucide-react";
-import { IconButton } from "./IconButton";
+import { IconButton } from "../ui/IconButton";
 import { useDismiss } from "./useDismiss";
 import styles from "./NotificationsButton.module.css";
 

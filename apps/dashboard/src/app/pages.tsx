@@ -1,7 +1,7 @@
 import type { ReactElement } from "react";
 import type { LucideIcon } from "lucide-react";
 import { ClipboardList } from "lucide-react";
-import { OrdersPage } from "../pages/OrdersPage";
+import { OrdersPage } from "../pages/orders/OrdersPage";
 
 export type Page = {
   path: string;

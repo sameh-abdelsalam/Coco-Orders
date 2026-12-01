@@ -8,7 +8,7 @@
 }
 
 .main {
-  padding-top: var(--topbar-height);
+  padding: calc(var(--topbar-height) + 24px) 24px 24px;
   margin-inline-start: var(--sidebar-width);
   min-height: 100vh;
   transition: margin var(--speed) ease;
@@ -24,5 +24,6 @@
 @media (max-width: 767px) {
   .main {
     margin-inline-start: 0;
+    padding: calc(var(--topbar-height) + 16px) 16px 16px;
   }
 }

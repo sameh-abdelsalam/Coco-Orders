@@ -1,0 +1,28 @@
+.wrap {
+  position: relative;
+  flex: none;
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  width: min(340px, calc(100vw - 32px));
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: 0 8px 24px rgb(45 27 105 / 12%);
+}
+
+.title {
+  margin: 0 0 8px;
+  font-weight: 600;
+  color: var(--color-brand);
+}
+
+.empty {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}

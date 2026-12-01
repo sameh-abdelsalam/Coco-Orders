@@ -1,19 +1,10 @@
-import { render, screen, within } from "@testing-library/react";
+import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router";
-import { App } from "../app/App";
+import { renderApp as renderAt } from "../test/renderApp";
 import { setPhone } from "../test/screen";
 
-function renderAt(path: string) {
-  return render(
-    <MemoryRouter initialEntries={[path]}>
-      <App />
-    </MemoryRouter>,
-  );
-}
-
 const sidebar = () => screen.getByTestId("sidebar");
-const toggle = () => screen.getByRole("button", { name: /القائمة/ });
+const toggle = () => screen.getByRole("button", { name: /القائمة$/ });
 
 describe("dashboard shell", () => {
   it("opens the orders page from the root address", () => {

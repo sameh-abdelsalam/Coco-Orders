@@ -1,4 +1,7 @@
 import { Package, PanelRightClose, PanelRightOpen } from "lucide-react";
+import { IconButton } from "./IconButton";
+import { NotificationsButton } from "./NotificationsButton";
+import { SearchBox } from "./SearchBox";
 import styles from "./TopBar.module.css";
 
 type TopBarProps = {
@@ -8,8 +11,6 @@ type TopBarProps = {
 };
 
 export function TopBar({ pageName, sidebarOpen, onToggleSidebar }: TopBarProps) {
-  const ToggleIcon = sidebarOpen ? PanelRightClose : PanelRightOpen;
-
   return (
     <header className={styles.topbar}>
       <div className={styles.brand}>
@@ -18,16 +19,15 @@ export function TopBar({ pageName, sidebarOpen, onToggleSidebar }: TopBarProps) 
         </span>
         <span className={styles.brandName}>Coco Orders</span>
       </div>
-      <button
-        type="button"
-        className={styles.toggle}
-        onClick={onToggleSidebar}
-        aria-label={sidebarOpen ? "إغلاق القائمة" : "فتح القائمة"}
+      <IconButton
+        icon={sidebarOpen ? PanelRightClose : PanelRightOpen}
+        label={sidebarOpen ? "إغلاق القائمة" : "فتح القائمة"}
         aria-expanded={sidebarOpen}
-      >
-        <ToggleIcon size={20} strokeWidth={1.75} aria-hidden="true" />
-      </button>
+        onClick={onToggleSidebar}
+      />
       <h1 className={styles.pageName}>{pageName}</h1>
+      <SearchBox />
+      <NotificationsButton />
     </header>
   );
 }

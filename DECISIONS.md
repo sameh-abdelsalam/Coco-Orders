@@ -34,5 +34,6 @@ One entry per decision, with date and reason. A changed decision is rewritten in
   Reason: the owner chose the look of a site he likes as the platform's identity.
 - D-021 Dashboards are built from zero with plain CSS; no UI template or component kit. Outline
   icons only, never emoji. Reason: owner's request.
-- D-022 Dashboard layout: fixed white top bar showing the page name; white sidebar on the right that
+- D-022 Dashboard layout: fixed white top bar showing the page name, a general search field and a
+  notifications bell; white sidebar on the right that
   opens and closes; pages never repeat their name inside. Reason: owner's request.

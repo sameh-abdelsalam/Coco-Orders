@@ -13,7 +13,12 @@
 
 ## Layout (right to left)
 
-- Top bar: fixed, white, full width, 64px. Holds the sidebar button and the current page name.
+- Top bar: fixed, white, full width, 64px. In order: brand, sidebar button, current page name,
+  general search field, notifications bell.
+- Search: one field "بحث عام"; it does not search anything until a piece that feeds it is approved.
+  Phone: a search button opens the field over the top bar; Escape or a tap outside closes it.
+- Notifications bell: opens a small panel; empty ("لا توجد إشعارات جديدة.") until a piece that sends
+  notifications is approved. Closes with the bell, Escape, or a click outside.
 - Sidebar: white, on the right, under the top bar. Open 248px with icon and label; closed 72px,
   icons only, label shown as a tooltip. Open/closed is saved in `localStorage` (`coco.sidebar`).
 - Phone (under 768px): sidebar hidden; the button slides it over the page with a dim backdrop;
